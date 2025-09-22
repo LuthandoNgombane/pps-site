@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services - PPS Firearm Training</title>
+  <link rel="icon" type="image/jpeg" href="pps-logo.jpg">
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore PPS Firearm Training's services, including firearm competency training, practical shooting, self-defense, and customized programs with certified instructor Chuma Ngombane.">
+  <meta name="keywords" content="firearm training services, PPS, firearm competency, shooting range, self-defense training, Chuma Ngombane, Johannesburg">
+  <meta name="author" content="PPS Firearm Training">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Services - PPS Firearm Training">
+  <meta property="og:description" content="Discover our comprehensive firearm training services, from classroom learning to hands-on shooting practice, led by certified instructor Chuma Ngombane.">
+  <meta property="og:image" content="pps-logo.jpg">
+  <meta property="og:url" content="https://www.ppsfirearmtraining.co.za/services.html">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Services - PPS Firearm Training">
+  <meta name="twitter:description" content="PPS Firearm Training offers expert-led courses in firearm safety, practical shooting, and self-defense.">
+  <meta name="twitter:image" content="pps-logo.jpg">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Add Font Awesome CDN -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <style>
+    :root {
+      --bs-primary: #E60000;
+      --bs-secondary: #555555;
+      --bs-dark: #000000;
+      --bs-light: #FFFFFF;
+    }
+
+    body {
+      background-image: url('https://images.unsplash.com/photo-1550684376-efcbd6e3f031?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: var(--bs-light);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    main {
+      flex: 1 0 auto;
+    }
+
+    footer {
+      flex-shrink: 0;
+    }
+
+    .navbar {
+      background-color: var(--bs-light);
+      z-index: 1000;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .navbar-brand, .nav-link {
+      color: var(--bs-dark) !important;
+    }
+
+     .star-divider {
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      font-size: 1.5rem;
+      flex-wrap: nowrap;
+      margin-top: -10px;
+      padding: 10px 0;
+      color: var(--bs-light);
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    .star-divider span {
+      flex: 1 1 10%;
+      text-align: center;
+    }
+
+    /* Star Overlay */
+    .star-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: var(--bs-light);
+      border-radius: 50%;
+      opacity: 0;
+      animation: twinkle 3s infinite;
+    }
+
+    /* Randomly position stars */
+    .star:nth-child(1) { top: 10%; left: 15%; animation-delay: 0s; }
+    .star:nth-child(2) { top: 20%; left: 85%; animation-delay: 0.5s; }
+    .star:nth-child(3) { top: 30%; left: 25%; animation-delay: 1s; }
+    .star:nth-child(4) { top: 40%; left: 75%; animation-delay: 1.5s; }
+    .star:nth-child(5) { top: 50%; left: 35%; animation-delay: 2s; }
+    .star:nth-child(6) { top: 60%; left: 65%; animation-delay: 2.5s; }
+    .star:nth-child(7) { top: 70%; left: 45%; animation-delay: 3s; }
+    .star:nth-child(8) { top: 80%; left: 55%; animation-delay: 3.5s; }
+    .star:nth-child(9) { top: 90%; left: 95%; animation-delay: 4s; }
+    .star:nth-child(10) { top: 15%; left: 45%; animation-delay: 4.5s; }
+
+    @keyframes twinkle {
+      0% { opacity: 0; transform: scale(1); }
+      50% { opacity: 0.8; transform: scale(1.5); }
+      100% { opacity: 0; transform: scale(1); }
+    }
+
+    .btn-primary {
+      background-color: var(--bs-primary);
+      border-color: var(--bs-primary);
+      color: var(--bs-light);
+    }
+
+    .btn-primary:hover {
+      background-color: #cc0000;
+      border-color: #cc0000;
+    }
+
+    .btn-outline-dark {
+      border-color: var(--bs-dark);
+      color: var(--bs-dark);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--bs-dark);
+      color: var(--bs-light);
+    }
+
+    .card {
+      background-color: rgba(255, 255, 255, 0.9);
+      color: var(--bs-dark);
+      border: 1px solid #ddd;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      z-index: 2;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+      border-top-left-radius: 8px;
+      border-top-right-radius: 8px;
+    }
+
+    a {
+      color: var(--bs-primary);
+    }
+
+    a:hover {
+      color: #cc0000;
+    }
+
+    .bullet-menu .nav-link {
+      font-weight: bold;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: color 0.3s ease, transform 0.2s ease;
+    }
+
+    .bullet-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      fill: currentColor;
+    }
+        
+    .bullet-menu .nav-link:hover {
+      color: var(--bs-primary) !important;
+      transform: translateX(4px);
+    }
+
+    .bullet-menu .nav-link.active {
+      color: var(--bs-primary) !important;
+    }
+
+    .services-section {
+      z-index: 2;
+    }
+
+    .services-section h2 {
+      color: var(--bs-light);
+      font-weight: bold;
+      z-index: 2;
+    }
+
+    .services-section .card-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      z-index: 2;
+    }
+
+    .services-section .card-text {
+      font-size: 1rem;
+      line-height: 1.6;
+      z-index: 2;
+    }
+
+    .text-center h1, .text-center p {
+      z-index: 2;
+    }
+    
+     footer.star-divider {
+      text-align: center;
+      padding: 10px 0;
+      font-size: 0.9rem;
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    footer.star-divider div {
+      margin-top: 0.5rem;
+    }
+    
+     /* Welcome Text */
+    .welcome-text {
+      width: 80%;
+      max-width: 800px;
+      margin: 0 auto;
+      background: rgba(0, 0, 0, 0.7);
+      color: var(--bs-light);
+      padding: 20px;
+      border-radius: 5px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    @media (max-width: 576px) {
+      .welcome-text {
+        width: 100%;
+        max-width: 300px;
+        padding: 15px;
+      }
+      .welcome-text h1 {
+        font-size: 2rem;
+      }
+      .welcome-text p {
+        font-size: 0.9rem;
+      }
+    }
+    
+  </style>
+</head>
+<body>
+  <!-- Star Overlay -->
+  <div class="star-overlay">
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+       <a class="navbar-brand" href="/" style="display: flex; flex-direction: column; align-items: center; border: 2px solid var(--bs-dark); padding: 5px;">
+        <img src="pps-logo-canva.webp" alt="PPS Logo" style="height: 50px; width: auto; max-width: 100%; object-fit: contain;">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav bullet-menu">
+          <li class="nav-item">
+            <a class="nav-link" href="/">
+              <svg class="bullet-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2"/>
+                <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2"/>
+                <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about">
+              <svg class="bullet-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2"/>
+                <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2"/>
+                <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              About
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="/services">
+              <svg class="bullet-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2"/>
+                <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2"/>
+                <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              Training
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/our-work">
+              <svg class="bullet-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2"/>
+                <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2"/>
+                <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              Place Order
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/contact">
+              <svg class="bullet-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2"/>
+                <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2"/>
+                <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              Contact
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="star-divider">
+      <span>★</span><span>★</span><span>★</span><span style="font-size: 2rem;">★</span><span>★</span><span>★</span><span>★</span>
+    </div>
+
+    <div class="container py-5">
+      <div class="welcome-text mb-4">
+        <h1>Training</h1>
+        <p>Comprehensive firearm training programs led by <strong>Chuma Ngombane</strong> – Certified Instructor, Assessor, and Moderator</p>
+      </div>
+
+      <div class="services-section">
+        <h2 class="text-center mb-4">What We Offer</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card h-100">
+              <img src="classroom-training.jpg" class="card-img-top" alt="Classroom training session">
+              <div class="card-body p-4">
+                <h3 class="card-title">Firearm Competency Training</h3>
+                <p class="card-text">
+                  Gain the knowledge required to become a certified firearm user. Our classroom-based training covers firearm safety, legal responsibilities, and competency requirements to ensure you meet all regulatory standards for licensing.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card h-100">
+              <img src="firearm-handling.jpg" class="card-img-top" alt="Shooting range practice">
+              <div class="card-body p-4">
+                <h3 class="card-title">Practical Firearm Handling</h3>
+                <p class="card-text">
+                  Build hands-on skills at our shooting range. Learn proper firearm handling, shooting techniques, and accuracy under the guidance of our expert instructor, ensuring you’re prepared for real-world scenarios.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card h-100">
+              <img src="self-defense.jpg" class="card-img-top" alt="Outdoor self-defense training">
+              <div class="card-body p-4">
+                <h3 class="card-title">Self-Defense and Situational Training</h3>
+                <p class="card-text">
+                  Prepare for real-world challenges with outdoor training sessions. We focus on self-defense techniques, situational awareness, and decision-making under pressure, empowering you to protect yourself and others responsibly.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card h-100">
+              <img src="customised-training.jpg" class="card-img-top" alt="PPS Firearm Training logo">
+              <div class="card-body p-4">
+                <h3 class="card-title">Customized Training Programs</h3>
+                <p class="card-text">
+                  We offer tailored training for individuals and groups, including beginners, security professionals, and law enforcement. Whether for personal safety or work purposes, our programs are designed to meet your specific needs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</main>
+
+    <div class="star-divider">
+      <span>★</span><span>★</span><span>★</span><span style="font-size: 2rem;">★</span><span>★</span><span>★</span><span>★</span>
+    </div>
+  
+    
+  <footer class="star-divider text-center py-4">
+    <div style="margin-top: 0.5rem; font-size: 0.9rem;">
+      © 2025
+      <a href="https://reticledev.co.za" target="_blank" style="color: var(--bs-light); text-decoration: none;">
+        Reticle Dev
+      </a> 
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

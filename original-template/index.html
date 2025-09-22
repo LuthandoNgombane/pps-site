@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PPS Firearm Training</title>
+  <link rel="icon" type="image/jpeg" href="pps-logo.jpg">
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="PPS Firearm Training offers professional firearm training by certified instructor Chuma Ngombane. Book your training today.">
+  <meta name="keywords" content="firearm training, PPS, firearm license, self-defense training, Chuma Ngombane, firearm safety, shooting range, training courses, Johannesburg">
+  <meta name="author" content="PPS Firearm Training">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="PPS Firearm Training">
+  <meta property="og:description" content="Train with certified instructor Chuma Ngombane. Learn firearm safety, defense, and licensing at PPS Firearm Training.">
+  <meta property="og:image" content="pps-logo.jpg">
+  <meta property="og:url" content="https://www.ppsfirearmtraining.co.za">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PPS Firearm Training">
+  <meta name="twitter:description" content="Train with certified instructor Chuma Ngombane. PPS Firearm Training offers quality courses for responsible firearm ownership.">
+  <meta name="twitter:image" content="pps-logo.jpg">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Add Font Awesome CDN -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <style>
+    :root {
+      --bs-primary: #E60000;
+      --bs-secondary: #555555;
+      --bs-dark: #000000;
+      --bs-light: #FFFFFF;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #fff, #f2f2f2);
+      color: var(--bs-dark);
+    }
+
+    .navbar {
+      background-color: var(--bs-light);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .navbar-brand, .nav-link {
+      color: var(--bs-dark) !important;
+    }
+
+    .star-divider {
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      font-size: 1.5rem;
+      flex-wrap: wrap;
+      margin-top: -10px;
+      padding: 10px 0;
+      color: var(--bs-dark);
+    }
+
+    .star-divider span {
+      flex: 1 1 10%;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--bs-primary);
+      border-color: var(--bs-primary);
+      color: var(--bs-light);
+    }
+
+    .btn-primary:hover {
+      background-color: #cc0000;
+      border-color: #cc0000;
+    }
+
+    .btn-outline-dark {
+      border-color: var(--bs-dark);
+      color: var(--bs-dark);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--bs-dark);
+      color: var(--bs-light);
+    }
+
+    .card {
+      background-color: #f8f9fa;
+      color: var(--bs-dark);
+      border: 1px solid #ddd;
+    }
+
+    a {
+      color: var(--bs-primary);
+    }
+
+    a:hover {
+      color: #cc0000;
+    }
+
+
+    .bullet-menu .nav-link {
+      font-weight: bold;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: color 0.3s ease, transform 0.2s ease;
+    }
+
+    .bullet-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      fill: currentColor;
+    }
+        
+    .bullet-menu .nav-link:hover {
+      color: var(--bs-primary) !important;
+      transform: translateX(4px);
+    }
+
+    .bullet-menu .nav-link.active {
+      color: var(--bs-primary) !important;
+    }
+
+
+
+    .d-grid.gap-2.d-sm-flex {
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+
+
+    .video-wrapper {
+      perspective: 1500px;
+      width: 100%;
+      max-width: 640px;
+      aspect-ratio: 9 / 16;
+      position: relative;
+      margin: 0 auto;
+    }
+    
+    .video-container {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.8s ease-in-out;
+    }
+    
+    .video-wrapper video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 8px;
+      object-fit: cover;
+      backface-visibility: hidden;
+    }
+    
+    #video1 {
+      transform: rotateY(0deg) translateZ(0);
+    }
+    
+    #video2 {
+      transform: rotateY(180deg) translateZ(0);
+    }
+    
+    .video-container.flipped {
+      transform: rotateY(180deg);
+    }
+
+
+
+
+    @media (min-width: 576px) {
+      .d-grid.gap-2.d-sm-flex {
+        flex-direction: row;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/">
+        <img src="pps-logo.jpg" width="200" alt="PPS Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav bullet-menu">
+          <li class="nav-item">
+            <a class="nav-link active" href="/">
+              <svg class="bullet-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2"/>
+                <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2"/>
+                <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about">
+              <svg class="bullet-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2"/>
+                <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2"/>
+                <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              About
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/services">
+              <svg class="bullet-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2"/>
+                <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2"/>
+                <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              Services
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/our-work">
+              <svg class="bullet-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2"/>
+                <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2"/>
+                <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              Our Work
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/contact">
+              <svg class="bullet-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2"/>
+                <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2"/>
+                <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              Contact
+            </a>
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <div class="star-divider">
+    <span>★</span><span>★</span><span>★</span><span style="font-size: 2rem;">★</span><span>★</span><span>★</span><span>★</span>
+  </div>
+
+  <div class="container py-5">
+    <div class="text-center mb-4">
+      <h1>Welcome to PPS Firearm Training</h1>
+      <p>Train with <strong>Chuma Ngombane</strong> – Instructor / Assessor / Moderator</p>
+    </div>
+
+    <div class="d-grid gap-2 d-sm-flex">
+      <a href="https://wa.me/27833292485" class="btn btn-primary btn-lg">Contact via WhatsApp</a>
+      <a href="mailto:chuma@ppsfirearmtraining.co.za" class="btn btn-outline-dark btn-lg">Email Instructor</a>
+    </div>
+  </div>
+
+
+   <div class="container py-5" id="video-section">
+      <div class="d-flex align-items-center justify-content-center">
+        <button id="rotateBtn" class="btn btn-outline-dark me-3" aria-label="Rotate Video">
+          <i class="fas fa-gun"></i>
+        </button>
+    
+        <!-- Video Wrapper -->
+        <div class="video-wrapper position-relative">
+          <div class="video-container" id="videoContainer">
+            <video id="video1" width="320" height="180" controls autoplay muted>
+              <source src="chuma-shooting-video.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <video id="video2" width="320" height="180" controls autoplay muted>
+              <source src="chuma-shooting-video-2.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+     <div class="star-divider">
+        <span>★</span><span>★</span><span>★</span><span style="font-size: 2rem;">★</span><span>★</span><span>★</span><span>★</span>
+    </div>
+    
+    
+    <footer class="star-divider text-center py-4">
+      <div style="margin-top: 0.5rem; font-size: 0.9rem;">
+          &copy; 2025
+        <a href="https://reticledev.co.za" target="_blank" style="color: inherit; text-decoration: none;">
+          Reticle Dev
+        </a> 
+      </div>
+    </footer>
+
+
+ <!-- Bootstrap Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+ const btn = document.getElementById('rotateBtn');
+ const videoContainer = document.getElementById('videoContainer');
+ const v1 = document.getElementById('video1');
+ const v2 = document.getElementById('video2');
+
+ btn.addEventListener('click', () => {
+  // Toggle the flipped class to rotate the container
+  videoContainer.classList.toggle('flipped');
+
+  // Pause the hidden video and play the visible one
+  if (videoContainer.classList.contains('flipped')) {
+    v1.pause();
+    v2.play();
+  } else {
+    v2.pause();
+    v1.play();
+  }
+});
+</script>
+
+</body>
+</html>
